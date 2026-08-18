@@ -7,3 +7,6 @@
 @media(max-width:900px),(pointer:coarse){.controls{inset:auto 13px 10px}.controls .jump-control{width:76px;height:58px;font-size:17px}.joystick{width:108px;height:108px;grid-template:36px 36px 36px/36px 36px 36px;border-width:3px}.joystick button{width:36px;height:36px;font-size:20px}.joystick i{width:26px;height:26px}}
 /* The same baked pixel background is used on the title screen, so no CSS shapes can break. */
 .title-bg{background:#ffc2d1 url('assets/strawberry-bg.png') center/cover no-repeat;image-rendering:pixelated}.title-bg:before{display:none}
+
+/* Keep the prefiltered logo clean; nearest-neighbor exposed source dithering on Berry’s face. */
+.start-card img{image-rendering:auto!important}
